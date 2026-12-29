@@ -10,6 +10,7 @@ let
 
       # Needed for sshfs/scp during recovery
       "openssh-sftp-server"
+      "fuse3-utils"
 
       # Convenient for debugging
       "tcpdump"
