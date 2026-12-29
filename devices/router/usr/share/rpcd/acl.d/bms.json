@@ -1,0 +1,10 @@
+{
+  "bms": {
+    "description": "Access for BMS automation.",
+    "read": {
+      "ubus": {
+        "luci-rpc": ["getDHCPLeases"]
+      }
+    }
+  }
+}
