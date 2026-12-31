@@ -214,3 +214,16 @@ config rule
     option dest_port '500'
     option proto 'udp'
     option target 'ACCEPT'
+
+config rule
+    option name 'Allow-Satellite-One-to-HA'
+    option src 'untrusted'
+    option src_ip '10.20.20.10'
+    option dest 'trusted'
+    option dest_ip '10.20.10.98'
+    list dest_port '8123' # Home Assistant for TTS results
+    list dest_port '8927' # Sendspin
+    list dest_port '8054' # Also Sendspin
+    list proto 'tcp'
+    list proto 'udp'
+    option target 'ACCEPT'
